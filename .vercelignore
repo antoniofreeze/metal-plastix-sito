@@ -1,0 +1,8 @@
+# file che NON vanno su Vercel
+*.py
+LEGGIMI.md
+_lavoro
+__pycache__
+.DS_Store
+CNAME
+.nojekyll

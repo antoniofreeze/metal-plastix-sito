@@ -4,3 +4,4 @@ __pycache__/
 # sorgenti e istruzioni: restano solo sul Mac, non vanno online
 *.py
 LEGGIMI.md
+.vercel

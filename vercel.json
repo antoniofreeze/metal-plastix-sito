@@ -1,0 +1,277 @@
+{
+ "trailingSlash": true,
+ "redirects": [
+  {
+   "source": "/:percorso*",
+   "has": [
+    {
+     "type": "host",
+     "value": "metalplastixsrl.it"
+    }
+   ],
+   "destination": "https://www.metalplastixsrl.it/:percorso*",
+   "statusCode": 301
+  },
+  {
+   "source": "/home",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/home/",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/news",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/news/",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/chi-siamo",
+   "destination": "/azienda/",
+   "statusCode": 301
+  },
+  {
+   "source": "/chi-siamo/",
+   "destination": "/azienda/",
+   "statusCode": 301
+  },
+  {
+   "source": "/le-nostre-certificazioni",
+   "destination": "/azienda/#certificazioni",
+   "statusCode": 301
+  },
+  {
+   "source": "/le-nostre-certificazioni/",
+   "destination": "/azienda/#certificazioni",
+   "statusCode": 301
+  },
+  {
+   "source": "/lavora-con-noi",
+   "destination": "/azienda/#lavora",
+   "statusCode": 301
+  },
+  {
+   "source": "/lavora-con-noi/",
+   "destination": "/azienda/#lavora",
+   "statusCode": 301
+  },
+  {
+   "source": "/lavora-con-noi-1",
+   "destination": "/azienda/#lavora",
+   "statusCode": 301
+  },
+  {
+   "source": "/lavora-con-noi-1/",
+   "destination": "/azienda/#lavora",
+   "statusCode": 301
+  },
+  {
+   "source": "/privacy-policy",
+   "destination": "/privacy/",
+   "statusCode": 301
+  },
+  {
+   "source": "/privacy-policy/",
+   "destination": "/privacy/",
+   "statusCode": 301
+  },
+  {
+   "source": "/terms-and-conditions",
+   "destination": "/privacy/",
+   "statusCode": 301
+  },
+  {
+   "source": "/terms-and-conditions/",
+   "destination": "/privacy/",
+   "statusCode": 301
+  },
+  {
+   "source": "/produzione-infissi-pvc",
+   "destination": "/prodotti/#pvc",
+   "statusCode": 301
+  },
+  {
+   "source": "/produzione-infissi-pvc/",
+   "destination": "/prodotti/#pvc",
+   "statusCode": 301
+  },
+  {
+   "source": "/infissi-pvc-arch-",
+   "destination": "/lavori/",
+   "statusCode": 301
+  },
+  {
+   "source": "/infissi-pvc-arch-/",
+   "destination": "/lavori/",
+   "statusCode": 301
+  },
+  {
+   "source": "/produzione-infissi-alluminio",
+   "destination": "/prodotti/#alluminio",
+   "statusCode": 301
+  },
+  {
+   "source": "/produzione-infissi-alluminio/",
+   "destination": "/prodotti/#alluminio",
+   "statusCode": 301
+  },
+  {
+   "source": "/infissi-alluminio-arch",
+   "destination": "/lavori/",
+   "statusCode": 301
+  },
+  {
+   "source": "/infissi-alluminio-arch/",
+   "destination": "/lavori/",
+   "statusCode": 301
+  },
+  {
+   "source": "/restauro",
+   "destination": "/prodotti/#restauro",
+   "statusCode": 301
+  },
+  {
+   "source": "/restauro/",
+   "destination": "/prodotti/#restauro",
+   "statusCode": 301
+  },
+  {
+   "source": "/cantieri-restauro",
+   "destination": "/lavori/#restauro",
+   "statusCode": 301
+  },
+  {
+   "source": "/cantieri-restauro/",
+   "destination": "/lavori/#restauro",
+   "statusCode": 301
+  },
+  {
+   "source": "/foto-lavori-per-architetti",
+   "destination": "/lavori/",
+   "statusCode": 301
+  },
+  {
+   "source": "/foto-lavori-per-architetti/",
+   "destination": "/lavori/",
+   "statusCode": 301
+  },
+  {
+   "source": "/tendaggi-interni-ed-esterni",
+   "destination": "/prodotti/#tende",
+   "statusCode": 301
+  },
+  {
+   "source": "/tendaggi-interni-ed-esterni/",
+   "destination": "/prodotti/#tende",
+   "statusCode": 301
+  },
+  {
+   "source": "/porte-sezionali",
+   "destination": "/prodotti/#sezionali",
+   "statusCode": 301
+  },
+  {
+   "source": "/porte-sezionali/",
+   "destination": "/prodotti/#sezionali",
+   "statusCode": 301
+  },
+  {
+   "source": "/pergole-e-tende-da-sole",
+   "destination": "/prodotti/#pergole",
+   "statusCode": 301
+  },
+  {
+   "source": "/pergole-e-tende-da-sole/",
+   "destination": "/prodotti/#pergole",
+   "statusCode": 301
+  },
+  {
+   "source": "/zanzariere",
+   "destination": "/prodotti/#zanzariere",
+   "statusCode": 301
+  },
+  {
+   "source": "/zanzariere/",
+   "destination": "/prodotti/#zanzariere",
+   "statusCode": 301
+  },
+  {
+   "source": "/tapparelle--monoblocchi",
+   "destination": "/prodotti/#tapparelle",
+   "statusCode": 301
+  },
+  {
+   "source": "/tapparelle--monoblocchi/",
+   "destination": "/prodotti/#tapparelle",
+   "statusCode": 301
+  },
+  {
+   "source": "/finestre-a-tetto",
+   "destination": "/prodotti/#tetto",
+   "statusCode": 301
+  },
+  {
+   "source": "/finestre-a-tetto/",
+   "destination": "/prodotti/#tetto",
+   "statusCode": 301
+  },
+  {
+   "source": "/porte-blindate",
+   "destination": "/prodotti/#blindate",
+   "statusCode": 301
+  },
+  {
+   "source": "/porte-blindate/",
+   "destination": "/prodotti/#blindate",
+   "statusCode": 301
+  },
+  {
+   "source": "/zero-5",
+   "destination": "/prodotti/#blindate",
+   "statusCode": 301
+  },
+  {
+   "source": "/zero-5/",
+   "destination": "/prodotti/#blindate",
+   "statusCode": 301
+  },
+  {
+   "source": "/archietto-castagna-francesco",
+   "destination": "/azienda/",
+   "statusCode": 301
+  },
+  {
+   "source": "/archietto-castagna-francesco/",
+   "destination": "/azienda/",
+   "statusCode": 301
+  },
+  {
+   "source": "/archietto-lima",
+   "destination": "/azienda/",
+   "statusCode": 301
+  },
+  {
+   "source": "/archietto-lima/",
+   "destination": "/azienda/",
+   "statusCode": 301
+  }
+ ],
+ "headers": [
+  {
+   "source": "/assets/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=604800"
+    }
+   ]
+  }
+ ]
+}
