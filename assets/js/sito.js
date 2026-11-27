@@ -134,7 +134,7 @@
     };
     var chiudiLb = function () {
       if (!lb.classList.contains("aperto")) return;
-      lb.classList.remove("aperto"); lb.setAttribute("inert", ""); sblocca(); lbImg.src = "";
+      lb.classList.remove("aperto"); lb.setAttribute("inert", ""); sblocca(); lbImg.removeAttribute("src");
       if (ultimoFocus) ultimoFocus.focus({ preventScroll: true });
     };
     voci.forEach(function (v) { v.addEventListener("click", function () { apriLb(v); }); });
