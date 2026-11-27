@@ -1,0 +1,6 @@
+_lavoro/
+__pycache__/
+.DS_Store
+# sorgenti e istruzioni: restano solo sul Mac, non vanno online
+*.py
+LEGGIMI.md

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img" aria-label="Disegno di una porta sezionale da garage">
+<defs>
+<linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe6fa"/><stop offset="1" stop-color="#eaf6fd"/></linearGradient>
+<linearGradient id="pan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f5f2"/><stop offset=".55" stop-color="#e2e5df"/><stop offset="1" stop-color="#cfd3cc"/></linearGradient>
+<linearGradient id="muro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#efe7da"/><stop offset="1" stop-color="#e6dccb"/></linearGradient>
+</defs>
+<rect width="960" height="720" fill="url(#cielo)"/>
+<circle cx="820" cy="110" r="54" fill="#f5b82e"/>
+<path d="M0 560 Q160 470 330 520 T680 500 T960 470 V720 H0Z" fill="#a9d79a"/>
+<path d="M90 200 L480 110 L870 200 V640 H90Z" fill="url(#muro)"/>
+<path d="M60 214 L480 92 L900 214" fill="none" stroke="#58595b" stroke-width="22" stroke-linejoin="round"/>
+<rect x="210" y="300" width="540" height="340" rx="6" fill="#3e4448"/>
+<g fill="url(#pan)" stroke="#b9beb6" stroke-width="3">
+<rect x="226" y="316" width="508" height="62" rx="4"/><rect x="226" y="382" width="508" height="62" rx="4"/>
+<rect x="226" y="448" width="508" height="62" rx="4"/><rect x="226" y="514" width="508" height="62" rx="4"/>
+<rect x="226" y="580" width="508" height="60" rx="4"/></g>
+<g stroke="#c9cdc5" stroke-width="2">
+<line x1="250" y1="347" x2="710" y2="347"/><line x1="250" y1="413" x2="710" y2="413"/><line x1="250" y1="479" x2="710" y2="479"/><line x1="250" y1="545" x2="710" y2="545"/></g>
+<rect x="455" y="600" width="50" height="10" rx="5" fill="#58595b"/>
+<rect x="0" y="640" width="960" height="80" fill="#cfc7b8"/>
+<g fill="none" stroke-width="10" stroke-linejoin="round" transform="translate(120 250)">
+<path d="M0 0 L26 6 V70 L0 76Z" stroke="#77c264"/><path d="M32 0 L58 6 V70 L32 76Z" stroke="#00a650"/><path d="M64 0 L92 7 V69 L64 76Z" stroke="#60bb46"/></g>
+</svg>

@@ -1,0 +1,974 @@
+{
+ "foto": {
+  "apertura-casa": {
+   "w": [
+    480,
+    960
+   ],
+   "r": 1.0
+  },
+  "apertura-cupola": {
+   "w": [
+    480,
+    960
+   ],
+   "r": 1.0
+  },
+  "apertura-veranda": {
+   "w": [
+    480,
+    960
+   ],
+   "r": 1.0
+  },
+  "prodotto-pvc": {
+   "w": [
+    480,
+    960,
+    1440
+   ],
+   "r": 1.0
+  },
+  "prodotto-alluminio": {
+   "w": [
+    480,
+    960,
+    1440
+   ],
+   "r": 1.2647
+  },
+  "prodotto-blindate": {
+   "w": [
+    480,
+    960,
+    1440
+   ],
+   "r": 0.9535
+  },
+  "prodotto-tapparelle": {
+   "w": [
+    480,
+    960
+   ],
+   "r": 0.678
+  },
+  "prodotto-zanzariere": {
+   "w": [
+    480,
+    960,
+    1440
+   ],
+   "r": 0.7373
+  },
+  "prodotto-pergole": {
+   "w": [
+    480,
+    960,
+    1440
+   ],
+   "r": 1.7778
+  },
+  "prodotto-tende": {
+   "w": [
+    480,
+    960,
+    1440
+   ],
+   "r": 1.0
+  },
+  "prodotto-tetto": {
+   "w": [
+    480,
+    960,
+    1440
+   ],
+   "r": 1.6831
+  },
+  "prodotto-restauro": {
+   "w": [
+    480,
+    960
+   ],
+   "r": 1.0
+  },
+  "pvc-taglio90": {
+   "w": [
+    480,
+    960,
+    1440
+   ],
+   "r": 1.5905
+  },
+  "pvc-profilo": {
+   "w": [
+    480,
+    960,
+    1440
+   ],
+   "r": 0.6669
+  },
+  "squadra-gruppo": {
+   "w": [
+    480,
+    960,
+    1440
+   ],
+   "r": 1.0
+  },
+  "persona-gaetano": {
+   "w": [
+    480,
+    960,
+    1440
+   ],
+   "r": 1.0051
+  },
+  "persona-giorgio": {
+   "w": [
+    480,
+    960,
+    1440
+   ],
+   "r": 0.9617
+  },
+  "persona-santino": {
+   "w": [
+    480,
+    960,
+    1440
+   ],
+   "r": 0.9617
+  },
+  "persona-castagna": {
+   "w": [
+    480
+   ],
+   "r": 0.8308
+  },
+  "persona-lima": {
+   "w": [
+    480,
+    960
+   ],
+   "r": 1.0
+  },
+  "veka-attestato": {
+   "w": [
+    480,
+    960,
+    1440
+   ],
+   "r": 1.503
+  },
+  "veka-firma": {
+   "w": [
+    480,
+    960,
+    1440
+   ],
+   "r": 1.503
+  },
+  "restauro-cupola": {
+   "w": [
+    480,
+    960
+   ],
+   "r": 1.0
+  },
+  "restauro-capriata": {
+   "w": [
+    480,
+    960
+   ],
+   "r": 1.0
+  },
+  "tinte-pellicole": {
+   "w": [
+    800,
+    1400
+   ],
+   "r": 1.8883
+  }
+ },
+ "galleria": [
+  {
+   "nome": "case-01",
+   "cat": "case",
+   "alt": "Vetrata scorrevole sulla terrazza con piscina",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-02",
+   "cat": "case",
+   "alt": "Finestra a nastro sulla sala da pranzo",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-03",
+   "cat": "case",
+   "alt": "Terrazza coperta con vetrate scorrevoli",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-04",
+   "cat": "case",
+   "alt": "Veranda con infissi in legno sul giardino",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-05",
+   "cat": "case",
+   "alt": "Soggiorno con finestra ad arco",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-06",
+   "cat": "case",
+   "alt": "Porta-finestra scorrevole su muro rosso",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-07",
+   "cat": "case",
+   "alt": "Casa di sera con vetrate scorrevoli",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-08",
+   "cat": "case",
+   "alt": "Soggiorno con vetrate sul terrazzo al tramonto",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-09",
+   "cat": "case",
+   "alt": "Zona pranzo con vetrata scorrevole",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-10",
+   "cat": "case",
+   "alt": "Terrazzo lungo con vetrate",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-11",
+   "cat": "case",
+   "alt": "Soggiorno luminoso con porte-finestre",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-12",
+   "cat": "case",
+   "alt": "Soggiorno con vetrate a tutta altezza",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-13",
+   "cat": "case",
+   "alt": "Vetrata a tutta altezza sul giardino",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-14",
+   "cat": "case",
+   "alt": "Veranda illuminata di sera",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-15",
+   "cat": "case",
+   "alt": "Open space con porte-finestre",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-16",
+   "cat": "case",
+   "alt": "Vetrata ad angolo, vista da fuori",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-17",
+   "cat": "case",
+   "alt": "Soggiorno su due livelli con grande finestra",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-18",
+   "cat": "case",
+   "alt": "Soggiorno con porta-finestra",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-19",
+   "cat": "case",
+   "alt": "Soggiorno con grandi vetrate",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-20",
+   "cat": "case",
+   "alt": "Soggiorno con parete in pietra e vetrate",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-21",
+   "cat": "case",
+   "alt": "Soggiorno con porta-finestra sulla vista",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-22",
+   "cat": "case",
+   "alt": "Cucina con vetrata a tutta altezza",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-23",
+   "cat": "case",
+   "alt": "Zona pranzo con vetrata sul terrazzo",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-24",
+   "cat": "case",
+   "alt": "Soggiorno con scala e finestre",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-25",
+   "cat": "case",
+   "alt": "Terrazza con piscina al tramonto",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "case-26",
+   "cat": "case",
+   "alt": "Porta in alluminio con lamelle",
+   "w": [
+    400,
+    640,
+    1080,
+    1600
+   ],
+   "r": 0.75
+  },
+  {
+   "nome": "case-27",
+   "cat": "case",
+   "alt": "Cancello in alluminio con lamelle",
+   "w": [
+    400,
+    640,
+    1080,
+    1600
+   ],
+   "r": 0.75
+  },
+  {
+   "nome": "restauro-01",
+   "cat": "restauro",
+   "alt": "Cupola restaurata",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-02",
+   "cat": "restauro",
+   "alt": "Cupola con i ponteggi",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-03",
+   "cat": "restauro",
+   "alt": "Facciata di una chiesa restaurata",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-04",
+   "cat": "restauro",
+   "alt": "Torre e facciata dopo il restauro",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-05",
+   "cat": "restauro",
+   "alt": "Soffitto in legno finito con lucernario",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-06",
+   "cat": "restauro",
+   "alt": "Soffitto a capriate in legno",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-07",
+   "cat": "restauro",
+   "alt": "Posa delle capriate in legno",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-08",
+   "cat": "restauro",
+   "alt": "Capriata sollevata con la gru",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-09",
+   "cat": "restauro",
+   "alt": "Capriata in acciaio sollevata",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-10",
+   "cat": "restauro",
+   "alt": "Capriate in legno sul tetto",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-11",
+   "cat": "restauro",
+   "alt": "Capriate in cantiere",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-12",
+   "cat": "restauro",
+   "alt": "Travi della copertura viste dall'alto",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-13",
+   "cat": "restauro",
+   "alt": "Capriate viste dall'interno",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-14",
+   "cat": "restauro",
+   "alt": "Copertura in tavolato",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-15",
+   "cat": "restauro",
+   "alt": "Copertura in legno in costruzione",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-16",
+   "cat": "restauro",
+   "alt": "Portone in legno restaurato",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-17",
+   "cat": "restauro",
+   "alt": "Scala in legno",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-18",
+   "cat": "restauro",
+   "alt": "Torre campanaria intonacata",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-19",
+   "cat": "restauro",
+   "alt": "Navata durante i lavori",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-20",
+   "cat": "restauro",
+   "alt": "Navata con i ponteggi",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-21",
+   "cat": "restauro",
+   "alt": "Interno di una chiesa prima dei lavori",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-22",
+   "cat": "restauro",
+   "alt": "Interno di una chiesa, inizio lavori",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-23",
+   "cat": "restauro",
+   "alt": "Torre e mura antiche",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-24",
+   "cat": "restauro",
+   "alt": "Mura antiche prima dei lavori",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-25",
+   "cat": "restauro",
+   "alt": "Tetto in coppi e cupola",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-26",
+   "cat": "restauro",
+   "alt": "Cupola con i ponteggi, da vicino",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-27",
+   "cat": "restauro",
+   "alt": "Ponteggi sulla cupola",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-28",
+   "cat": "restauro",
+   "alt": "Facciata e cupola durante i lavori",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-29",
+   "cat": "restauro",
+   "alt": "Cupola durante i lavori",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-30",
+   "cat": "restauro",
+   "alt": "Facciata e cupola",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-31",
+   "cat": "restauro",
+   "alt": "Sopralluogo in cantiere",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  },
+  {
+   "nome": "restauro-32",
+   "cat": "restauro",
+   "alt": "Sopralluogo sul ponteggio",
+   "w": [
+    400,
+    640,
+    1080
+   ],
+   "r": 1.0
+  }
+ ],
+ "tinte": [
+  {
+   "nome": "Antracite",
+   "veka": "VEKA Spectral anthrazit ultramatt",
+   "colore": "#3d4144"
+  },
+  {
+   "nome": "Grigio finestra",
+   "veka": "VEKA Spectral fenstergrau ultramatt",
+   "colore": "#9c9fa4"
+  },
+  {
+   "nome": "Umbra",
+   "veka": "VEKA Spectral umbra ultramatt",
+   "colore": "#5b544e"
+  },
+  {
+   "nome": "Nero grafite",
+   "veka": "VEKA Spectral graphitschwarz ultramatt",
+   "colore": "#363638"
+  },
+  {
+   "nome": "Verde abete",
+   "veka": "VEKA Spectral tannengrün ultramatt",
+   "colore": "#3b473b"
+  },
+  {
+   "nome": "Bianco",
+   "veka": "VEKA Spectral weiß ultramatt",
+   "colore": "#fffaf6"
+  },
+  {
+   "nome": "Bianco puro",
+   "veka": "VEKA Spectral reinweiß ultramatt",
+   "colore": "#fff9eb"
+  },
+  {
+   "nome": "Marrone seppia",
+   "veka": "VEKA Spectral sepiabraun ultramatt",
+   "colore": "#482b01"
+  },
+  {
+   "nome": "Rovere antico",
+   "veka": "VEKA Spectral tender oak antik ultramatt",
+   "colore": "#ad906c",
+   "legno": "legno-rovere-antico.webp"
+  },
+  {
+   "nome": "Rovere grigio",
+   "veka": "VEKA Spectral tender oak grau ultramatt",
+   "colore": "#817f77",
+   "legno": "legno-rovere-grigio.webp"
+  },
+  {
+   "nome": "Rovere bianco",
+   "veka": "VEKA Spectral tender oak weiß ultramatt",
+   "colore": "#e1dcc8",
+   "legno": "legno-rovere-bianco.webp"
+  }
+ ],
+ "marchi": [
+  {
+   "nome": "veka",
+   "alt": "VEKA Premium Partner",
+   "w": 241,
+   "h": 120
+  },
+  {
+   "nome": "finestra-italiana",
+   "alt": "Finestra Italiana",
+   "w": 321,
+   "h": 120
+  },
+  {
+   "nome": "sial",
+   "alt": "SIAL",
+   "w": 340,
+   "h": 120
+  },
+  {
+   "nome": "alusystems",
+   "alt": "Alusystems",
+   "w": 334,
+   "h": 120
+  },
+  {
+   "nome": "ng-line",
+   "alt": "NG Line",
+   "w": 120,
+   "h": 120
+  },
+  {
+   "nome": "rgm",
+   "alt": "RGM Living Outdoor",
+   "w": 292,
+   "h": 120
+  },
+  {
+   "nome": "biorol",
+   "alt": "Biorol Italia",
+   "w": 420,
+   "h": 71
+  },
+  {
+   "nome": "comas",
+   "alt": "Comas Group",
+   "w": 420,
+   "h": 104
+  },
+  {
+   "nome": "giva",
+   "alt": "GIVA – Nast Design",
+   "w": 120,
+   "h": 120
+  },
+  {
+   "nome": "zerocinque",
+   "alt": "Zero Cinque",
+   "w": 312,
+   "h": 120
+  },
+  {
+   "nome": "secom",
+   "alt": "Secom",
+   "w": 281,
+   "h": 120
+  }
+ ]
+}
