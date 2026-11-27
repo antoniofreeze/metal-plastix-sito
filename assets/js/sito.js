@@ -190,7 +190,8 @@
       b.disabled = true; b.textContent = "Invio in corso…";
       fetch(modulo.getAttribute("data-ajax"), { method: "POST", headers: { "Accept": "application/json" }, body: new FormData(modulo) })
         .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
-        .then(function () {
+        .then(function (j) {
+          if (!j || j.success === false || j.success === "false") throw new Error("non inviato");
           modulo.reset();
           esito.textContent = "Grazie! Abbiamo ricevuto la richiesta: ti richiamiamo entro 48 ore.";
           esito.className = "esito ok";
