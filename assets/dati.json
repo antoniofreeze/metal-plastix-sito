@@ -91,6 +91,27 @@
    ],
    "r": 1.0
   },
+  "prodotto-sezionali": {
+   "w": [
+    480,
+    710
+   ],
+   "r": 1.2348
+  },
+  "sezionali-serranda": {
+   "w": [
+    480,
+    710
+   ],
+   "r": 1.2348
+  },
+  "sezionali-industriale": {
+   "w": [
+    480,
+    800
+   ],
+   "r": 1.5009
+  },
   "pvc-taglio90": {
    "w": [
     480,
